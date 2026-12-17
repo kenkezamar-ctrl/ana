@@ -1,48 +1,39 @@
-# موقع عمار كنزاري البحثي
+# أرشيف مصدر موقع عمار كنزاري البحثي
 
-أرشيف مصدر منظم للمحتوى المنشور على WordPress.com.
+هذا المستودع مخصص لحفظ ملفات المصدر والنسخ المؤرشفة لمحتوى موقع WordPress.com. **ليس هو الفهرس المركزي للأبحاث، وليس نسخة تشغيلية كاملة من WordPress، ولا يزامن التعديلات تلقائياً مع الموقع المنشور.**
 
-- الموقع: https://amarkenzari.wordpress.com/
+- الموقع المنشور: https://amarkenzari.wordpress.com/
 - الهوية: عمار كنزاري | باحث حر
-- منصة النشر الأساسية: WordPress.com
+- المنصة المنشورة: WordPress.com
 - الفرع الأساسي: `main`
 
-## فهرس منشورات Figshare ومعرّفات DOI
+## فهرس الموقع
 
-- [قائمة المنشورات الخمسة ومعرّفات DOI](research/figshare-publications.md)
-- [فهرس بحث القوة الخامسة والدخان الكوني والماء](research/fifth-force-cosmic-smoke-water.md)
+راجع [فهرس أرشيف الموقع](wordpress/site-manifest.md) للوصول إلى الصفحات السبع المؤرشفة، والمنشورات، وأجزاء الترويسة والتذييل.
 
-## الأبحاث
+## محتويات الأرشيف
 
-1. [الزمن قبل المادة والمكان؟](wordpress/pages/time-before-matter-space.wp-blocks.html)
-2. [الماء وأصل المادة والتوازن الكوني](wordpress/pages/water-origin-matter-cosmic-balance.wp-blocks.html)
-3. [النفس والقرين والقلب والفؤاد والواسطة بينهم](wordpress/pages/nafs-qarin-heart-fuad.wp-blocks.html)
-4. [القوة الخامسة والدخان الكوني والماء: صفحة WordPress](https://amarkenzari.wordpress.com/bibliotheque-de-recherche/fifth-force-cosmic-smoke-water/)
+- `wordpress/pages/` — ملفات مصدر صفحات Gutenberg.
+- `wordpress/posts/` — ملفات مصدر المنشورات.
+- `wordpress/template-parts/` — ملفات أجزاء القالب المؤرشفة.
+- `translations/` — الترجمات المحفوظة بحسب اللغة.
+- `research/` — ملفات تعريفية وفهارس بحثية مساندة.
 
-## صفحات الموقع
+## أين توجد قائمة الأبحاث المنشورة؟
 
-- [الرئيسية](wordpress/pages/home.wp-blocks.html)
-- [مكتبة الأبحاث](wordpress/pages/research-library.wp-blocks.html)
-- [عن الباحث](wordpress/pages/about.wp-blocks.html)
-- [المستجدات البحثية](wordpress/pages/updates.wp-blocks.html)
+القائمة الموحدة للأبحاث ومعرّفات DOI توجد في المستودع المركزي:
 
-## المنشورات والأرشفة
+[kenkezamar-ctrl/ammar — فهرس الأبحاث](https://github.com/kenkezamar-ctrl/ammar)
 
-- [Une recherche en mouvement](wordpress/posts/une-recherche-en-mouvement.wp-blocks.html)
-- [سياسة التوثيق والأرشفة والنزاهة البحثية](wordpress/posts/documentation-archiving-policy.wp-blocks.html)
-
-## السياسات وأجزاء القالب
-
-- [سياسة التوثيق والأرشفة والنزاهة البحثية](wordpress/posts/documentation-archiving-policy.wp-blocks.html)
-- [جزء الترويسة](wordpress/template-parts/header.wp-blocks.html)
-- [جزء التذييل](wordpress/template-parts/footer.wp-blocks.html)
-
-## فهرس الأرشيف
-
-راجع [فهرس الموقع](wordpress/site-manifest.md) للوصول إلى جميع الصفحات وروابطها.
+سجلات Figshare هي المرجع الأصلي لبيانات النشر والملفات. أما ملفات هذا المستودع فهي نسخ مصدر وأرشفة لمحتوى الموقع.
 
 ## حدود الأرشيف والمزامنة
 
-هذا المستودع يحفظ المحتوى المصدر لصفحات Gutenberg السبع، والمنشورين البحثيين، وجزأي الترويسة والتذييل من القالب، إضافة إلى فهارس DOI. ولا يمثل نسخة كاملة من WordPress؛ فهو لا يشمل قاعدة البيانات أو إعدادات القالب أو مكتبة الوسائط أو الإضافات أو إعدادات الحساب.
+هذا المستودع لا يشمل قاعدة بيانات WordPress أو إعدادات الحساب أو جميع إعدادات القالب أو مكتبة الوسائط والإضافات. تعديل الملفات في GitHub لا يحدّث الموقع تلقائياً؛ يجب تنفيذ التعديل في WordPress ثم تحديث نسخة الأرشيف، أو العكس وفق مراجعة يدوية واضحة. لا تضع كلمات مرور أو مفاتيح API أو بيانات دخول في هذا المستودع.
 
-WordPress هو المصدر المنشور الأساسي. تعديل الملفات في GitHub لا يحدّث الموقع تلقائيًا على الخطة المجانية؛ لذلك تُزامن الملفات بعد كل تعديل منشور مهم. لا تضع كلمات مرور أو مفاتيح API أو بيانات دخول في هذا المستودع.
+## طريقة التحديث
+
+1. حدّد الصفحة أو المنشور المنشور الذي تريد أرشفته.
+2. احتفظ بنسخة من المحتوى المنشور في ملفه المقابل داخل `wordpress/`.
+3. حدّث [site-manifest.md](wordpress/site-manifest.md) إذا أُضيفت صفحة أو منشور أو تغيّر رابطه.
+4. راجع الفروقات قبل اعتماد التعديل.
